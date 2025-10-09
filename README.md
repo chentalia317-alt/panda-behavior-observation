@@ -14,17 +14,6 @@ Data were recorded every 5 minutes using direct observation and smartphone-based
 
 ---
 
-## 📂 Repository Structure
-data/
-raw/          # Original CSVs (one per observation session)
-processed/    # Cleaned and merged data
-docs/           # Methodology, data dictionary, behavior codebook
-scripts/        # Validation and merge scripts
-notebooks/      # Jupyter notebooks for analysis
-assets/         # Figures, diagrams
-.github/        # Issue templates and workflows
----
-
 ## 🔍 Data Model
 | Variable | Type | Description |
 |-----------|------|-------------|
@@ -42,22 +31,6 @@ assets/         # Figures, diagrams
 Full definitions in [`docs/data_dictionary.csv`](docs/data_dictionary.csv).
 
 ---
-
-## ⚙️ Quickstart
-1. **Install dependencies**
-   ```bash
-   pip install pandas
-   git lfs install
-2.	Validate and merge
-python scripts/01_validate_and_merge.py --input_dir data/raw --out data/processed/observations.csv
-
-## Example Analysis Ideas
-	•	Correlation between visitor count and panda visibility
-	•	Time-based activity trends (REST vs PLAY vs HIDE)
-	•	Noise level distribution across weekdays vs weekends
-	•	Impact of shouting or flash on visibility drops
-
-⸻
 
 ## 🧩 Preliminary Observations (Pilot Study)
 

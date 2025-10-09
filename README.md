@@ -2,6 +2,8 @@
 
 **A pilot dataset exploring how visitor density and noise affect giant panda behavior and visibility.**
 
+**❗️There are surprises in the images**
+
 ---
 
 ## Overview

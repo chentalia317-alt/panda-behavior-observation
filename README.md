@@ -59,10 +59,6 @@ python scripts/01_validate_and_merge.py --input_dir data/raw --out data/processe
 
 ⸻
 
-## Preliminary Observations(pilot study)
-
-P---
-
 ## 🧩 Preliminary Observations (Pilot Study)
 
 This dataset represents a **pilot experiment** conducted on 9 January 2025 at the Chengdu Research Base of Giant Panda Breeding (CDGPB-OP1).  
@@ -84,6 +80,7 @@ This pilot phase thus serves as a baseline for future, larger-scale behavioral a
 This repository documents a **pilot** observation project using simple methods  
 (manual head counts, phone-based noise app).  
 Read the one-page report here: [`docs/pilot_summary.md`](docs/pilot_summary.md)
+
 
 ### Preview
 ![Visitor vs Noise](assets/figures/visitor_noise_correlation.png)

@@ -1,0 +1,11 @@
+name,type,allowed_values,description,example
+site_id,string,any,"Observation site code","CDGPB-OP1"
+clip_date,date,YYYY-MM-DD,"Local date of observation","2025-01-09"
+clip_start_local,time,HH:MM 24h,"Clip start time local","11:00"
+visitor_count_est,int,>=0,"Estimated visitors visible at site","35"
+noise_db_est,float,30-120,"Noise level proxy dB(A)","64.0"
+shouting_event,int,0 or 1,"Tourist shouting observed","0"
+flash_event,int,0 or 1,"Flash photography observed","0"
+panda_behavior_codes,string,"codebook terms","REST"
+panda_visibility,int,0-3,"0=none,1=low/partial,2=medium,3=full","2"
+annotator_id,string,initials,"Coder initials","TC"

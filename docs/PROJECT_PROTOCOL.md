@@ -13,7 +13,7 @@ To examine how variations in visitor density and noise influence giant panda vis
 
 ## Data Collection Method
 - **Sampling Type:** Field observation + real-time video support  
-- **Device Used:** iPhone 14 Pro (video and picture recording)  
+- **Device Used:** iPhone 14 Pro (picture recording)  
 - **Noise Measurement:** Noise Meter App (mobile sound level meter)  
 - **Observation Variables:**  
   - `visitor_count_est`: estimated number of visitors visible from the observation point  

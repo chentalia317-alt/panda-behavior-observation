@@ -78,6 +78,17 @@ This pilot phase thus serves as a baseline for future, larger-scale behavioral a
 > Note: Visitor counts were **estimated by eye** within the camera’s field of view.  
 > Subsequent datasets may incorporate automated counting, decibel logging, or weather-related controls to improve precision and reproducibility.
 
+---
+
+## 📄 Pilot Summary (by a high-school student)
+This repository documents a **pilot** observation project using simple methods  
+(manual head counts, phone-based noise app).  
+Read the one-page report here: [`docs/pilot_summary.md`](docs/pilot_summary.md)
+
+### Preview
+![Visitor vs Noise](assets/figures/visitor_noise_correlation.png)
+
+
 ## ✍️ Citation
 
 If you use this dataset, please cite:

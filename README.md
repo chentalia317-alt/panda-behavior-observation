@@ -1,6 +1,6 @@
 # 🐼 Panda–Human Coexistence Database
 
-**An open dataset exploring how visitor density and noise affect giant panda behavior and visibility.**
+**A pilot dataset exploring how visitor density and noise affect giant panda behavior and visibility.**
 
 ---
 
